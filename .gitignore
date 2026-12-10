@@ -1,4 +1,4 @@
-# Local configuration and secrets
+# Local secrets and runtime files
 .env
 .env.*
 !.env.example
@@ -7,7 +7,6 @@
 **/email.xml
 **/destinatario.txt
 **/recipients.txt
-**/refresh_token.enc
 **/*.enc
 **/*.clixml
 **/*.pfx
