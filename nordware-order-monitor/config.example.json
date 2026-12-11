@@ -1,0 +1,11 @@
+{
+  "ApiBaseUrl": "https://integration.example.invalid",
+  "TokenUrl": "https://identity.example.invalid/oauth/token",
+  "ClientId": "YOUR_AUTHORIZED_CLIENT_ID",
+  "OrdersPath": "/api/orders",
+  "LastErrorPath": "/api/orders/last-error",
+  "Platform": "Demo",
+  "SmtpServer": "smtp.example.invalid",
+  "SmtpPort": 587,
+  "IncludeRawError": false
+}
