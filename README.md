@@ -6,7 +6,7 @@ Portfólio de automação de processos corporativos, integração de sistemas e 
 
 | Projeto | Objetivo |
 | --- | --- |
-| [Order Monitor](nordware-order-monitor/) | Monitorar falhas de integração e notificar por e-mail |
+| [Order Monitor](nordware-order-monitor/) | V3.1 — monitorar erros e confirmar regularizações por pedido, com alertas por e-mail |
 | [Exchange Rate](sap-b1-exchange-rate/) | Atualizar cotação do dólar a partir do Banco Central |
 | [Business Partners](sap-b1-business-partners/) | Atualizar cadastros em lote via Service Layer |
 | [Price Update](sap-b1-price-update/) | Apoiar a análise e atualização de preços |
